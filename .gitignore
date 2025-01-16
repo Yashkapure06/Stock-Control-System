@@ -23,3 +23,5 @@
 hs_err_pid*
 replay_pid*
 /bin/
+config.bat
+node_modules
